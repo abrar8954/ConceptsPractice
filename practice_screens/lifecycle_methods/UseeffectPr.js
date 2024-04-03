@@ -1,0 +1,1 @@
+//Functional Component Life cycle methods

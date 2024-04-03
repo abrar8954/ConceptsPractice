@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "ConceptsPractice",
+    "slug": "ConceptsPractice",
+    "plugins": [
+      [
+        "react-native-fbsdk-next",
+        {
+          "appID": "1069965580353358",
+          "clientToken": "5e122653f7ea699777d1bc691168840e",
+          "displayName": "ExpoFirebase"
+        
+        }
+      ]
+    ],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.abrarsardar.ConceptsPractice"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e9ee431e-6fd0-40f7-84f3-d59e842fc38d"
+      }
+    }
+  }
+}
